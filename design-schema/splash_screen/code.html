@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Space+Grotesk:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#ffdea5",
+                        "on-secondary": "#1b1c1c",
+                        "surface-tint": "#ffb4ac",
+                        "on-surface-variant": "#c6c6c6",
+                        "primary": "#ffffff",
+                        "on-primary-fixed-variant": "#ffdad6",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed-dim": "#8f0e12",
+                        "on-secondary-container": "#e4e2e1",
+                        "primary-fixed": "#b22a27",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#b22a27",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#000000",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-container": "#000000",
+                        "on-tertiary-fixed": "#ffffff",
+                        "surface-variant": "#353534",
+                        "on-primary-fixed": "#ffffff",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-fixed-dim": "#5d4201",
+                        "on-secondary-fixed-variant": "#3b3b3b",
+                        "on-tertiary-fixed-variant": "#ffdea5",
+                        "secondary": "#c8c6c5",
+                        "primary-container": "#ffc7c1",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#acabaa",
+                        "on-error-container": "#ffdad6",
+                        "secondary-container": "#474747",
+                        "outline": "#919191",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "on-primary": "#410002",
+                        "outline-variant": "#474747",
+                        "surface": "#131313",
+                        "on-tertiary": "#261900",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "secondary-fixed": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-container": "#af8b47",
+                        "tertiary-fixed": "#775a19",
+                        "inverse-surface": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .noir-grain {
+            position: relative;
+        }
+        .noir-grain::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.04;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .vignette {
+            background: radial-gradient(circle, transparent 20%, rgba(0,0,0,0.8) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body m-0 p-0 noir-grain overflow-hidden">
+<!-- Hero Section / Splash Background -->
+<div class="relative h-screen w-full flex flex-col justify-end md:justify-center items-start overflow-hidden">
+<!-- Cinematic Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Cinematic noir scene" class="w-full h-full object-cover filter grayscale contrast-125 brightness-50" data-alt="Cinematic wide shot of a silhouette detective in a long coat standing under a flickering yellow streetlamp in a rain-slicked dark alleyway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWe-JUvNAXUOFPOLpv-5hFRLJ8qXixSuMnuazwhBfh8yernKB-YQBidJZYlpvGD78ZKhRQapSiorqZncX_E0denxNzXI7GnyOHUtwG19P9SN8Kfofo5y5T_6AJsxITHCBbEdEUSoqNUqEQuFXzUmy0zNoXW0lAij0UrDpOXnEdEzc6IXOtoVJZJaIIruawWeeZ4cDPHHID-ZF3GzKeCOjG5dtr1e_r1L7CIZ-TQl9eCvxlJgZyP0Pwc-yXZuUg3TAGai9Y1q3Eiqs"/>
+<!-- Overlay Vignette -->
+<div class="absolute inset-0 vignette"></div>
+<!-- Rain Texture Simulation -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/10 to-background/90"></div>
+</div>
+<!-- Top Bar Navigation (Suppressing shell per task, but keeping Brand Identity) -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 md:px-12 h-20">
+<div class="text-xl font-headline font-black text-white tracking-widest uppercase">
+                NOIR DETECTIVE
+            </div>
+<div class="hidden md:flex gap-8">
+<span class="font-label text-sm text-on-surface-variant tracking-[0.2em] uppercase">SYSTEM.BOOT_V.4.9</span>
+<span class="font-label text-sm text-primary-fixed tracking-[0.2em] uppercase">ACCESS_DENIED</span>
+</div>
+</header>
+<!-- Main Splash Content -->
+<main class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pb-24 md:pb-0">
+<div class="flex flex-col space-y-6 max-w-2xl">
+<!-- Chapter/Metadata Heading -->
+<div class="flex items-center space-x-4">
+<span class="h-[1px] w-12 bg-primary-fixed"></span>
+<p class="font-label text-sm tracking-[0.4em] text-primary-fixed uppercase font-bold">CASE FILE: 49-B | THE COLD ALLEY</p>
+</div>
+<!-- Dramatic Title -->
+<h1 class="font-headline text-7xl md:text-9xl font-black leading-none text-white tracking-tighter uppercase">
+                    NOIR<br/>
+<span class="text-primary-fixed-dim">DETECTIVE</span>
+</h1>
+<!-- Teaser Description -->
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed border-l-2 border-primary-fixed pl-6 mt-4 italic">
+                    "The city doesn't sleep; it just hides its sins in the shadows. Grab your coat, detective. This one is going to leave a mark."
+                </p>
+<!-- CTA Section -->
+<div class="mt-12 group">
+<button class="relative bg-primary text-background font-headline font-black text-2xl px-12 py-6 rounded-none flex items-center gap-4 transition-all duration-300 hover:bg-primary-fixed hover:text-white active:bg-primary-fixed-dim shadow-[0_40px_60px_-15px_rgba(0,0,0,0.8)]">
+                        START CASE
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<!-- Decorative Typewriter Label -->
+<div class="mt-4 flex items-center gap-2 opacity-50 group-hover:opacity-100 transition-opacity">
+<span class="font-label text-[10px] tracking-[0.3em] uppercase">INPUT_STAMP: 24.10.48</span>
+<span class="h-2 w-2 bg-primary-fixed animate-pulse"></span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Elements / Metadata -->
+<footer class="absolute bottom-10 left-6 md:left-12 z-10 flex flex-col md:flex-row md:items-end gap-6 pointer-events-none">
+<div class="flex flex-col space-y-1">
+<span class="font-label text-[10px] text-on-surface-variant tracking-widest uppercase">LATITUDE: 40.7128° N</span>
+<span class="font-label text-[10px] text-on-surface-variant tracking-widest uppercase">LONGITUDE: 74.0060° W</span>
+</div>
+<div class="hidden md:block w-[1px] h-10 bg-outline-variant/30"></div>
+<div class="max-w-xs">
+<p class="font-label text-[10px] text-on-surface-variant leading-tight tracking-wider uppercase">
+                    WARNING: ALL DATA COLLECTED IN THIS DOSSIER IS CLASSIFIED UNDER THE NATIONAL SECURITY ACT. UNAUTHORIZED ACCESS IS PUNISHABLE BY LAW.
+                </p>
+</div>
+</footer>
+<!-- Right Side Vertical Layout Element -->
+<aside class="hidden lg:flex absolute right-12 top-1/2 -translate-y-1/2 flex-col space-y-12 items-center z-10">
+<div class="flex flex-col items-center gap-4 rotate-90 origin-center whitespace-nowrap">
+<span class="font-label text-[10px] tracking-[0.5em] text-on-surface-variant uppercase">EVIDENCE_LOG_OPEN</span>
+<div class="h-[1px] w-24 bg-outline-variant"></div>
+<span class="font-label text-[10px] tracking-[0.5em] text-primary-fixed uppercase font-bold">LIVE_SCANNER</span>
+</div>
+<div class="flex flex-col gap-6">
+<div class="w-10 h-10 border border-outline-variant flex items-center justify-center text-white/50 hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-sm" data-icon="volume_up">volume_up</span>
+</div>
+<div class="w-10 h-10 border border-outline-variant flex items-center justify-center text-white/50 hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-sm" data-icon="settings">settings</span>
+</div>
+</div>
+</aside>
+<!-- Redaction Element (Visual Polish) -->
+<div class="absolute top-1/4 right-0 w-64 h-8 bg-black z-0 opacity-80 -rotate-12 translate-x-12"></div>
+<div class="absolute bottom-1/4 left-0 w-96 h-12 bg-black z-0 opacity-80 rotate-6 -translate-x-24"></div>
+</div>
+</body></html>

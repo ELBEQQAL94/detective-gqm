@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/Users/NB/Desktop/workspace/invest-tracker-system && npm run lint 2>&1)"
+    ]
+  }
+}

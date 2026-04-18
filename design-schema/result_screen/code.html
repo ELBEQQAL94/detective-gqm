@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOIR DETECTIVE - CASE RESOLUTION</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Space+Grotesk:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffdea5",
+                    "on-secondary": "#1b1c1c",
+                    "surface-tint": "#ffb4ac",
+                    "on-surface-variant": "#c6c6c6",
+                    "primary": "#ffffff",
+                    "on-primary-fixed-variant": "#ffdad6",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-fixed-dim": "#8f0e12",
+                    "on-secondary-container": "#e4e2e1",
+                    "primary-fixed": "#b22a27",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-container-highest": "#353534",
+                    "inverse-primary": "#b22a27",
+                    "error-container": "#93000a",
+                    "surface-dim": "#131313",
+                    "on-tertiary-container": "#000000",
+                    "on-surface": "#e5e2e1",
+                    "on-primary-container": "#000000",
+                    "on-tertiary-fixed": "#ffffff",
+                    "surface-variant": "#353534",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container-low": "#1c1b1b",
+                    "tertiary-fixed-dim": "#5d4201",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-tertiary-fixed-variant": "#ffdea5",
+                    "secondary": "#c8c6c5",
+                    "primary-container": "#ffc7c1",
+                    "surface-container": "#201f1f",
+                    "secondary-fixed-dim": "#acabaa",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#474747",
+                    "outline": "#919191",
+                    "error": "#ffb4ab",
+                    "background": "#131313",
+                    "on-primary": "#410002",
+                    "outline-variant": "#474747",
+                    "surface": "#131313",
+                    "on-tertiary": "#261900",
+                    "on-error": "#690005",
+                    "on-background": "#e5e2e1",
+                    "surface-bright": "#3a3939",
+                    "secondary-fixed": "#c8c6c5",
+                    "inverse-on-surface": "#313030",
+                    "tertiary-container": "#af8b47",
+                    "tertiary-fixed": "#775a19",
+                    "inverse-surface": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Space Grotesk"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-grain {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-white">
+<!-- Top Bar Navigation Shell Suppressed per Transactional/Task-Focused Rule -->
+<main class="min-h-screen relative overflow-hidden flex flex-col items-center pt-12 pb-24 px-6 lg:px-12 bg-grain">
+<!-- Header Branding (Manual since Shell is suppressed) -->
+<div class="w-full max-w-5xl mb-12 flex justify-between items-end border-b border-outline-variant/20 pb-4">
+<div>
+<span class="font-label text-xs tracking-[0.3em] text-on-surface-variant uppercase">Final Disposition</span>
+<h1 class="font-headline font-black text-4xl lg:text-6xl tracking-tighter uppercase leading-none">NOIR DETECTIVE</h1>
+</div>
+<div class="text-right">
+<span class="font-label text-xs tracking-widest text-primary-fixed">CASE FILE: 49-B</span>
+</div>
+</div>
+<div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Result Reveal Area (Primary Focus) -->
+<div class="lg:col-span-7 space-y-8">
+<!-- Case Verdict Card -->
+<div class="bg-surface-container-high p-8 shadow-[0_40px_60px_-15px_rgba(0,0,0,0.8)] relative group">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">policy</span>
+</div>
+<div class="mb-10">
+<span class="font-label text-[10px] tracking-[0.4em] text-on-surface-variant uppercase block mb-2">Subject Selection</span>
+<h2 class="font-headline font-black text-3xl uppercase tracking-tight">The Verdict</h2>
+</div>
+<!-- Flip Reveal Simulation (Visual Layout) -->
+<div class="flex flex-col md:flex-row gap-6 items-center">
+<div class="w-full md:w-64 aspect-[3/4] bg-surface-container-lowest relative overflow-hidden border border-outline-variant/10 shadow-2xl">
+<img class="w-full h-full object-cover grayscale opacity-80 contrast-125" data-alt="gritty black and white police mugshot of a shadowed man with a scarred cheek under a single harsh spotlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVQvwQcLTBxMcPLdQ7PQYVYsPOOSlG0tnXu7PJx2cMmIKx6b48hmI9ZbImcu7OLZr-uIXokNuw_9Eot8f2twg_jN0VCv-gq8_3NkavPaYiLH5zLcDpAuyxSqZhqRQIGVrxkzO-hh17QgaK89cT_VwlqjZIzENvzPibVkhGt3bux2iXuWGrmlhXsa7ZFWA1ItJu8VwRh8D4U6pzMhoAd7a9KQ006TlEuhrVjajQVyTIGAw4Eyx5mNX0Cs5V4W-uGEapEq5_TYy3NRc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-fixed text-white px-2 py-1 font-label text-[10px] tracking-widest uppercase">THE KILLER</span>
+</div>
+</div>
+<div class="flex-1 space-y-4">
+<div class="border-l-4 border-primary-fixed pl-6 py-2">
+<h3 class="font-headline font-black text-4xl text-primary tracking-tighter italic">GUILTY</h3>
+<p class="text-on-surface-variant text-sm mt-2 leading-relaxed">
+                                    The forensics from the crime scene match the fiber samples found in Elias Thorne's overcoat. Your instincts were correct. Justice is served in the shadows.
+                                </p>
+</div>
+<div class="bg-surface-container-lowest p-4">
+<div class="flex justify-between items-center">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">Accuracy</span>
+<span class="font-headline font-bold text-xl text-primary tracking-widest">100%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Rank Promotion Block -->
+<div class="bg-primary-fixed text-white p-8 relative overflow-hidden">
+<div class="relative z-10">
+<span class="font-label text-[10px] tracking-[0.5em] uppercase opacity-70">Precinct Update</span>
+<h2 class="font-headline font-black text-5xl uppercase tracking-tighter mt-2">Promoted to Detective</h2>
+<p class="font-body text-sm mt-4 max-w-md opacity-90">
+                            Commissioner Vance has recognized your cold efficiency. Your access to the Central Archive has been granted.
+                        </p>
+</div>
+<!-- Aesthetic Brass Polish -->
+<div class="absolute -right-12 -bottom-12 opacity-10">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+</div>
+</div>
+<!-- Stats & Ledger (Asymmetric Side Column) -->
+<div class="lg:col-span-5 space-y-6 lg:mt-12">
+<div class="bg-surface-container-low p-6 border-t border-tertiary-fixed/30">
+<h3 class="font-label text-xs tracking-[0.3em] text-tertiary uppercase mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">analytics</span> Performance Ledger
+                    </h3>
+<div class="space-y-4">
+<div class="flex justify-between items-end border-b border-outline-variant/10 pb-2">
+<div>
+<p class="font-label text-[10px] text-on-surface-variant uppercase">Investigation Time</p>
+<p class="font-headline text-xl text-primary tracking-tight">14:42</p>
+</div>
+<span class="font-label text-xs text-primary-fixed">+ 1,200 PTS</span>
+</div>
+<div class="flex justify-between items-end border-b border-outline-variant/10 pb-2">
+<div>
+<p class="font-label text-[10px] text-on-surface-variant uppercase">Evidence Collected</p>
+<p class="font-headline text-xl text-primary tracking-tight">12 / 15</p>
+</div>
+<span class="font-label text-xs text-primary-fixed">+ 850 PTS</span>
+</div>
+<div class="flex justify-between items-end border-b border-outline-variant/10 pb-2">
+<div>
+<p class="font-label text-[10px] text-on-surface-variant uppercase">Witness Interviews</p>
+<p class="font-headline text-xl text-primary tracking-tight">4</p>
+</div>
+<span class="font-label text-xs text-primary-fixed">+ 400 PTS</span>
+</div>
+<div class="pt-6">
+<p class="font-label text-[10px] text-on-surface-variant uppercase text-center mb-1">TOTAL CASE SCORE</p>
+<p class="font-headline text-6xl text-center font-black tracking-tighter text-primary">2,450</p>
+</div>
+</div>
+</div>
+<!-- Redaction Visual Element -->
+<div class="bg-on-surface p-8 h-24 flex items-center justify-center group cursor-pointer relative overflow-hidden transition-all duration-700 hover:bg-surface-container-highest">
+<span class="font-headline font-black text-surface text-xl uppercase tracking-[0.2em] group-hover:hidden">TOP SECRET</span>
+<p class="hidden group-hover:block font-body text-xs text-on-surface text-center italic">"Next case involves the Mayor's daughter. Watch your back."</p>
+<div class="absolute inset-0 bg-grain opacity-50 pointer-events-none"></div>
+</div>
+<!-- Actions -->
+<div class="pt-8 space-y-4">
+<button class="w-full bg-primary text-on-primary py-5 font-headline font-black text-lg uppercase tracking-widest hover:bg-primary-fixed-dim hover:text-white transition-all active:scale-[0.98]">
+                        CLOSE DOSSIER
+                    </button>
+<button class="w-full border border-tertiary-fixed/20 bg-transparent text-tertiary-fixed py-4 font-label text-xs uppercase tracking-[0.4em] hover:bg-tertiary-fixed hover:text-white transition-all">
+                        ARCHIVE RESULTS
+                    </button>
+</div>
+</div>
+</div>
+<!-- Background Atmospheric Element -->
+<div class="fixed top-0 right-0 w-1/3 h-full pointer-events-none opacity-20">
+<img class="w-full h-full object-cover mix-blend-overlay" data-alt="abstract composition of venetian blind shadows casting long sharp geometric lines across a textured dark charcoal wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4BFRBmTTcYkKYaQT2saPRSWQlL_4VdJJS0OusTLUBG8ryezogQKvr7nYLZbHSOXl8c19R-jd_ABc7x1R6DxvQeu-16bsyz7Atq_VrOVBLhU6VgfE34QclkqR6dJ22mlfMGYrlvyYWWvejbGOL2BVud7jiXNcz2n2ONknR7uSDj0UaOnihr0xZz6PxfYO0Qyr0I9FKVmpd5vg4xWup5EdXzePiuy9fw6umYG1AsrA57dUjvvt5-Z-2Cae6FrVh00QYmoaM8Z5MBlE"/>
+</div>
+</main>
+<!-- Navigation Shell Suppressed per Transactional Rule -->
+</body></html>

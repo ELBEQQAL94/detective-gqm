@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Space+Grotesk:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#ffdea5",
+                        "on-secondary": "#1b1c1c",
+                        "surface-tint": "#ffb4ac",
+                        "on-surface-variant": "#c6c6c6",
+                        "primary": "#ffffff",
+                        "on-primary-fixed-variant": "#ffdad6",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed-dim": "#8f0e12",
+                        "on-secondary-container": "#e4e2e1",
+                        "primary-fixed": "#b22a27",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#b22a27",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#000000",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-container": "#000000",
+                        "on-tertiary-fixed": "#ffffff",
+                        "surface-variant": "#353534",
+                        "on-primary-fixed": "#ffffff",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-fixed-dim": "#5d4201",
+                        "on-secondary-fixed-variant": "#3b3b3b",
+                        "on-tertiary-fixed-variant": "#ffdea5",
+                        "secondary": "#c8c6c5",
+                        "primary-container": "#ffc7c1",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#acabaa",
+                        "on-error-container": "#ffdad6",
+                        "secondary-container": "#474747",
+                        "outline": "#919191",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "on-primary": "#410002",
+                        "outline-variant": "#474747",
+                        "surface": "#131313",
+                        "on-tertiary": "#261900",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "secondary-fixed": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-container": "#af8b47",
+                        "tertiary-fixed": "#775a19",
+                        "inverse-surface": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-smudge {
+            box-shadow: 0 40px 60px -15px rgba(0, 0, 0, 0.9);
+        }
+        .redacted {
+            background-color: #000000;
+            color: transparent;
+            user-select: none;
+        }
+        .grain-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen">
+<div class="grain-texture fixed inset-0 z-[100]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#131313] shadow-[0_40px_60px_-15px_rgba(0,0,0,0.8)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer" data-icon="menu">menu</span>
+<h1 class="font-['Epilogue'] font-black uppercase tracking-widest text-xl text-white">NOIR DETECTIVE</h1>
+</div>
+<div class="font-['Space_Grotesk'] text-sm tracking-widest text-white">
+            00:00 | 0 PTS
+        </div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Section Header -->
+<div class="mb-12 border-l-4 border-primary-fixed pl-6">
+<p class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant mb-2">Subject Classification</p>
+<h2 class="font-headline font-black text-5xl uppercase tracking-tighter text-white">SUSPECTS</h2>
+<p class="font-body text-on-surface-variant mt-4 max-w-xl">
+                The usual suspects. Each with a motive, each with a secret. One of them is the key to Case File: 49-B. Review the evidence carefully before committing to an arrest.
+            </p>
+</div>
+<!-- Suspects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+<!-- Suspect Card 1 -->
+<div class="bg-surface-container-high p-0 relative group flex flex-col ink-smudge">
+<div class="relative h-96 overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-125 brightness-75" data-alt="gritty black and white portrait of a man in a fedora with harsh shadows across his face, film grain aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf3V1RMIdpQrYEIH_k7RzNPvAL1leBwwfCVvBRDxjKmLeJwEUMQwRuiRBeAEEwkrjYuL0oSuihfYamSU0gSP0eHlDSkw1tj-Xck7INOATZIdeX4vg-UlhJ4Jj-35bBKnZlTwt0NOQ64RBkHu6kdcKW3WmCx6rloMOlJLgyhgs8FVTW0hGJKvvj_s2ag0KQH2KRPMqRdFojvqqfHuDrQpsSqADttUyFINKF6PQHSEXDt_wd8d5QgH5Qy8xG_IUp9EUqtxFotMA6OSw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4 bg-primary-fixed text-white px-3 py-1 text-[10px] font-black tracking-widest uppercase">PRIMARY TARGET</div>
+</div>
+<div class="p-6 flex-grow border-l-8 border-transparent group-hover:border-primary-fixed transition-all">
+<h3 class="font-headline font-black text-2xl uppercase mb-2 text-white">ELIAS VANCE</h3>
+<div class="flex gap-4 mb-4">
+<span class="font-label text-[10px] text-tertiary-fixed uppercase tracking-wider">Alias: THE FIXER</span>
+<span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">Age: 44</span>
+</div>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-6">
+                        Spotted near the warehouse at 02:00. Has a history of tampering with city records. Known to carry a gold-plated lighter he never uses.
+                    </p>
+<div class="bg-surface-container-low p-4">
+<span class="font-label text-[10px] text-primary-fixed font-bold uppercase block mb-1">PSYCH PROFILE</span>
+<p class="font-body text-xs italic text-secondary-fixed">"Calculated, silent, and smells of expensive tobacco and cheap gin."</p>
+</div>
+</div>
+</div>
+<!-- Suspect Card 2 -->
+<div class="bg-surface-container-high p-0 relative group flex flex-col ink-smudge">
+<div class="relative h-96 overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-150 brightness-50" data-alt="moody film noir style portrait of a woman in a trench coat, eyes hidden by shadow, cinematic low light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt0qsiwfrQhM03kFUwghFy5hokA3w_4bc-xrQgljdnieVzvnMqlcyMJESD03LP-9Hq5nkh8A-wXxuFhgLpt5Ykw4yPk3gsbZBSJ8VZTAcr7Ty8oil047gEWjutU-5i8p1BR8Nk2qbT_nnOFwi1Qk827y7xraNWaTCa3Ajk4hFgiuE2Ip44iPmqniDLWPOZxrKCMInPdj6-MCBAP4_nZC-WYh9Sb-qxgaBLDvTuz1lgiJ_tY8oU2xtuqydxQNhvdMyJgUNxE60X0a0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+</div>
+<div class="p-6 flex-grow border-l-8 border-transparent group-hover:border-primary-fixed transition-all">
+<h3 class="font-headline font-black text-2xl uppercase mb-2 text-white">LENA ROSSI</h3>
+<div class="flex gap-4 mb-4">
+<span class="font-label text-[10px] text-tertiary-fixed uppercase tracking-wider">Alias: RED NIGHT</span>
+<span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">Age: 29</span>
+</div>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-6">
+                        The last person to speak with the victim. Her alibi is thin, like a cigarette paper. Claims she was at the Blue Note, but the bartender doesn't remember her.
+                    </p>
+<div class="bg-surface-container-low p-4">
+<span class="font-label text-[10px] text-primary-fixed font-bold uppercase block mb-1">INTEL</span>
+<p class="font-body text-xs italic text-secondary-fixed">"She's a ghost in a silk dress. Hard to pin down, harder to break."</p>
+</div>
+</div>
+</div>
+<!-- Suspect Card 3 -->
+<div class="bg-surface-container-high p-0 relative group flex flex-col ink-smudge">
+<div class="relative h-96 overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-125 brightness-75" data-alt="harshly lit mugshot of a rugged man with a scar, dark background, noir shadows, heavy contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuslWxLP9GwDT56haJX9J5ne-pfglk1ga_q92_4uK2kZ38KrYaxRTFXtVeiOFF1fU9yijxdaOJtK3Ssqxe4BKFdZ-10-PQeah02BYM1XHaeHcDP64RamX7uyADvMlM_TlU7C_Nkel9fHXlTGIepopcOUFlRCWq5Lig5WwRbQF2dtsFAK7NYPQnKkbq8iJuv0seNzADSygKAtUyBGjmYWg6-MjlMy98_tQ4305HuktO1yL1m1AZyyaps0QCEGwDHNe50puTBUfELHI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+</div>
+<div class="p-6 flex-grow border-l-8 border-transparent group-hover:border-primary-fixed transition-all">
+<h3 class="font-headline font-black text-2xl uppercase mb-2 text-white">ARTHUR "SULLY"</h3>
+<div class="flex gap-4 mb-4">
+<span class="font-label text-[10px] text-tertiary-fixed uppercase tracking-wider">Alias: THE KNUCKLES</span>
+<span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">Age: 38</span>
+</div>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-6">
+                        Former heavy for the O'Malley crew. Recently paroled. His fingerprints were found on a discarded ledger at the scene.
+                    </p>
+<div class="bg-surface-container-low p-4">
+<span class="font-label text-[10px] text-primary-fixed font-bold uppercase block mb-1">OBSERVATION</span>
+<p class="font-body text-xs italic text-secondary-fixed">"Muscle without a brain, or a very good actor. Needs pressure."</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Single Commit Action -->
+<div class="bg-[#2A2A2A] p-12 ink-smudge flex flex-col items-center text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary-fixed"></div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4" data-icon="gavel">gavel</span>
+<h3 class="font-headline font-black text-3xl uppercase text-white mb-4">THE FINAL VERDICT</h3>
+<p class="font-body text-on-surface-variant max-w-lg mb-8">
+                Once a suspect is locked in, the investigation closes. Evidence will be processed and the sentence will be passed. Are you certain of your lead?
+            </p>
+<button class="bg-white text-on-primary-container px-12 py-5 font-headline font-black text-lg uppercase tracking-widest hover:bg-[#B22A27] hover:text-white transition-colors duration-300 active:scale-95">
+                LOCK IN SUSPECT
+            </button>
+<p class="mt-6 font-label text-[10px] uppercase tracking-widest text-on-surface-variant opacity-50">
+                Warning: This action is final and cannot be redacted.
+            </p>
+</div>
+</main>
+<!-- Navigation Shell (BottomNavBar) -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 bg-[#131313] shadow-[0_-20px_50px_rgba(0,0,0,0.9)] h-20">
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="folder_open">folder_open</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest">DOSSIER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="search_check">search_check</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest">CLUES</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#B22A27] font-bold" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest">SUSPECTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history_edu">history_edu</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest">ARCHIVE</span>
+</a>
+</nav>
+<!-- Sidebar Decoration -->
+<div class="fixed left-0 top-0 h-full w-1 bg-primary-fixed/20 hidden lg:block"></div>
+<div class="fixed right-0 top-0 h-full w-1 bg-primary-fixed/20 hidden lg:block"></div>
+</body></html>

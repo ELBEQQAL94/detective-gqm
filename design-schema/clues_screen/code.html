@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#ffdea5",
+                        "on-secondary": "#1b1c1c",
+                        "surface-tint": "#ffb4ac",
+                        "on-surface-variant": "#c6c6c6",
+                        "primary": "#ffffff",
+                        "on-primary-fixed-variant": "#ffdad6",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed-dim": "#8f0e12",
+                        "on-secondary-container": "#e4e2e1",
+                        "primary-fixed": "#b22a27",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#b22a27",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#000000",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-container": "#000000",
+                        "on-tertiary-fixed": "#ffffff",
+                        "surface-variant": "#353534",
+                        "on-primary-fixed": "#ffffff",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-fixed-dim": "#5d4201",
+                        "on-secondary-fixed-variant": "#3b3b3b",
+                        "on-tertiary-fixed-variant": "#ffdea5",
+                        "secondary": "#c8c6c5",
+                        "primary-container": "#ffc7c1",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#acabaa",
+                        "on-error-container": "#ffdad6",
+                        "secondary-container": "#474747",
+                        "outline": "#919191",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "on-primary": "#410002",
+                        "outline-variant": "#474747",
+                        "surface": "#131313",
+                        "on-tertiary": "#261900",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "secondary-fixed": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-container": "#af8b47",
+                        "tertiary-fixed": "#775a19",
+                        "inverse-surface": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-white min-h-screen overflow-x-hidden">
+<div class="fixed inset-0 grain-texture z-[100]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#131313] shadow-[0_40px_60px_-15px_rgba(0,0,0,0.8)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer" data-icon="menu">menu</span>
+<h1 class="text-white text-xl font-black font-headline uppercase tracking-widest">NOIR DETECTIVE</h1>
+</div>
+<div class="flex items-center bg-[#2A2A2A] px-4 py-1">
+<span class="text-white font-label text-sm font-bold tracking-tighter">00:00 | 0 PTS</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Section Header -->
+<div class="mb-12">
+<div class="flex items-center gap-2 mb-2">
+<div class="h-1 w-8 bg-primary-fixed"></div>
+<span class="text-primary-fixed font-label text-xs font-bold tracking-[0.2em] uppercase">Current Investigation</span>
+</div>
+<h2 class="text-5xl font-black font-headline tracking-tighter uppercase leading-[0.9]">EVIDENCE<br/>ANALYSIS</h2>
+</div>
+<!-- Clue Card Deck Container -->
+<div class="relative h-[500px] flex items-center justify-center">
+<!-- Background Stacks (Visual depth) -->
+<div class="absolute w-[95%] h-[400px] bg-surface-container-high translate-y-4 translate-x-2 shadow-2xl opacity-40"></div>
+<div class="absolute w-[98%] h-[420px] bg-surface-container-high translate-y-2 translate-x-1 shadow-xl opacity-70"></div>
+<!-- Active Swipeable Clue Card -->
+<div class="relative z-10 w-full h-[450px] bg-[#EAE8E4] text-black p-8 shadow-[0_30px_70px_rgba(0,0,0,0.8)] flex flex-col overflow-hidden group">
+<!-- Typewriter Paper Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEbt6JT6_-vKbnfr1fePjheBvShw0ib2m1umwBBMZ32LonYgVPId9AvGxR5QhaFqGbmb11U0EOs5l-bTzugtgjBB3VcpgeNkSZvuH3PACUlJJZiFXqng4xw-FVpAb839RNfetGyPCbaQdygUXlTGnZF9etzW20jrJNvPNDUZ2AUgB4QGyCmomM2pOQlxPlkJJhsobVLERWsKqfI9qtPH_84aO_bHWVAUuFsSuPx7iexcJ-x30bUpgONyfxR5MlIIz51vZ71pukfTI');"></div>
+<div class="flex justify-between items-start mb-6 border-b border-black/10 pb-4">
+<div>
+<p class="font-label text-[10px] uppercase font-bold tracking-widest text-black/60">Case Ref: 49-B-772</p>
+<p class="font-label text-xs font-bold">Exhibit #014</p>
+</div>
+<div class="bg-black text-white px-2 py-1 text-[10px] font-black tracking-widest uppercase">Classified</div>
+</div>
+<div class="flex-grow">
+<p class="font-body text-lg leading-relaxed mb-6 italic text-black/80">
+                        "I heard the shots fired around 2:15 AM. The rain was heavy, but the sound was unmistakable. A dark sedan sped away from the docks shortly after. The driver wore a grey fedora—couldn't see the face, but the hand on the wheel... it was missing a finger."
+                    </p>
+<div class="grid grid-cols-2 gap-4 mt-8">
+<div class="aspect-square bg-black/5 flex items-center justify-center p-2 border border-black/10">
+<img class="w-full h-full object-cover grayscale contrast-125 mix-blend-multiply opacity-80" data-alt="high contrast black and white grainy photo of a deserted rainy shipping dock at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC47mlJAljbDdCy9HPJrHp-nvBYkmpp6SNqf2TrDv2VIt9RKd8ghD-RAndXBcotcGHk3gKjDArOC9n4Y7Si8DZrCmJyRnhOmK6TiVV9SI5knG1PfR4d6fRZPiCy0XQLq3PoNXRvjLDLFRuvPXgOdALnImA6w8klCpLglsQ7VWGKfXKYNL9JRIN_2MowqCPWo2f1vn1GA4wxxMJgl3z9iknLo6riXawH4-J876TuGFcUP66s4f8HbHZuaGZI3ztH37YJzPOHCw9o8k8"/>
+</div>
+<div class="font-label text-[10px] leading-tight flex flex-col justify-end space-y-2 uppercase tracking-tighter">
+<div class="border-l-2 border-primary-fixed pl-2">
+<p class="font-bold">Subject:</p>
+<p>Unknown Driver</p>
+</div>
+<div class="border-l-2 border-primary-fixed pl-2">
+<p class="font-bold">Location:</p>
+<p>Pier 14, East Basin</p>
+</div>
+<div class="border-l-2 border-primary-fixed pl-2">
+<p class="font-bold">Status:</p>
+<p>Verifying Statement...</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Redaction Logic -->
+<div class="mt-8 pt-4 border-t border-black/20 flex justify-between items-end">
+<div class="flex gap-4">
+<button class="bg-black text-white px-6 py-2 font-headline text-xs font-bold uppercase tracking-widest active:bg-primary-fixed-dim transition-colors">Dismiss</button>
+<button class="border border-black/20 px-6 py-2 font-headline text-xs font-bold uppercase tracking-widest hover:bg-black/5 transition-colors">Archive</button>
+</div>
+<span class="font-label text-[10px] text-black/40">Page 1 of 12</span>
+</div>
+<!-- Swiping indicator overlays (visual only) -->
+<div class="absolute top-1/2 -right-4 translate-x-full group-hover:translate-x-0 transition-transform duration-500 bg-primary-fixed text-white p-4 font-headline font-black rotate-90">
+                    SWIPE RIGHT TO ANALYZE
+                </div>
+</div>
+</div>
+<!-- Quick Interaction / FAB Area (Suppressed per rules, but showing clues context) -->
+<div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-high p-6 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="fingerprint">fingerprint</span>
+<h3 class="font-headline font-bold uppercase text-sm">Latent Prints</h3>
+<p class="text-on-surface-variant text-xs">Matching prints against police database. Estimated time: 4m 12s.</p>
+</div>
+<div class="bg-surface-container-high p-6 flex flex-col gap-3">
+<span class="material-symbols-outlined text-tertiary" data-icon="history_edu">history_edu</span>
+<h3 class="font-headline font-bold uppercase text-sm">Witness Logs</h3>
+<p class="text-on-surface-variant text-xs">Statement verified by Officer Malloy. Credibility: High.</p>
+</div>
+<div class="bg-[#B22A27] p-6 flex flex-col gap-3 text-white">
+<span class="material-symbols-outlined" data-icon="warning" style="font-variation-settings: 'FILL' 1;">warning</span>
+<h3 class="font-headline font-bold uppercase text-sm">Case Progress</h3>
+<p class="text-white/80 text-xs font-bold">12/12 Clues collected. Transfer to SUSPECTS file available.</p>
+<a class="mt-auto bg-white text-black text-[10px] font-black py-2 text-center uppercase tracking-widest hover:bg-white/90 transition-all" href="#">Go to Suspects</a>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 h-20 bg-[#131313] shadow-[0_-20px_50px_rgba(0,0,0,0.9)]">
+<button class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">DOSSIER</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#B22A27] font-bold active:scale-95">
+<span class="material-symbols-outlined" data-icon="search_check" style="font-variation-settings: 'FILL' 1;">search_check</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">CLUES</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">SUSPECTS</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#C6C6C6] hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">ARCHIVE</span>
+</button>
+</nav>
+<!-- Drawer (Hidden by default but structured) -->
+<aside class="fixed top-0 left-0 h-full w-80 bg-[#2A2A2A] z-[60] -translate-x-full transition-transform duration-300 shadow-2xl shadow-black border-r border-white/5">
+<div class="flex flex-col h-full py-8 px-6">
+<h2 class="text-[#B22A27] font-black font-headline mb-8 text-xl">CASE FILE: 49-B</h2>
+<nav class="flex flex-col gap-2">
+<div class="bg-[#B22A27] text-white p-4 flex items-center gap-4 cursor-pointer font-['Space_Grotesk'] text-sm uppercase font-bold">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span>CURRENT CASE</span>
+</div>
+<div class="text-[#C6C6C6] hover:bg-[#131313] hover:pl-2 p-4 flex items-center gap-4 transition-all duration-200 cursor-pointer font-['Space_Grotesk'] text-sm uppercase">
+<span class="material-symbols-outlined" data-icon="find_in_page">find_in_page</span>
+<span>EVIDENCE LOG</span>
+</div>
+<div class="text-[#C6C6C6] hover:bg-[#131313] hover:pl-2 p-4 flex items-center gap-4 transition-all duration-200 cursor-pointer font-['Space_Grotesk'] text-sm uppercase">
+<span class="material-symbols-outlined" data-icon="radio">radio</span>
+<span>POLICE SCANNER</span>
+</div>
+<div class="mt-auto pt-8 border-t border-white/5">
+<div class="text-[#C6C6C6] hover:bg-[#131313] p-4 flex items-center gap-4 transition-all cursor-pointer font-['Space_Grotesk'] text-sm uppercase">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>SETTINGS</span>
+</div>
+<div class="text-[#C6C6C6] hover:bg-primary-fixed hover:text-white p-4 flex items-center gap-4 transition-all cursor-pointer font-['Space_Grotesk'] text-sm uppercase">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>EXIT</span>
+</div>
+</div>
+</nav>
+</div>
+</aside>
+</body></html>

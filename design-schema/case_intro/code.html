@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;900&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffdea5",
+                    "on-secondary": "#1b1c1c",
+                    "surface-tint": "#ffb4ac",
+                    "on-surface-variant": "#c6c6c6",
+                    "primary": "#ffffff",
+                    "on-primary-fixed-variant": "#ffdad6",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-fixed-dim": "#8f0e12",
+                    "on-secondary-container": "#e4e2e1",
+                    "primary-fixed": "#b22a27",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-container-highest": "#353534",
+                    "inverse-primary": "#b22a27",
+                    "error-container": "#93000a",
+                    "surface-dim": "#131313",
+                    "on-tertiary-container": "#000000",
+                    "on-surface": "#e5e2e1",
+                    "on-primary-container": "#000000",
+                    "on-tertiary-fixed": "#ffffff",
+                    "surface-variant": "#353534",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container-low": "#1c1b1b",
+                    "tertiary-fixed-dim": "#5d4201",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-tertiary-fixed-variant": "#ffdea5",
+                    "secondary": "#c8c6c5",
+                    "primary-container": "#ffc7c1",
+                    "surface-container": "#201f1f",
+                    "secondary-fixed-dim": "#acabaa",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#474747",
+                    "outline": "#919191",
+                    "error": "#ffb4ab",
+                    "background": "#131313",
+                    "on-primary": "#410002",
+                    "outline-variant": "#474747",
+                    "surface": "#131313",
+                    "on-tertiary": "#261900",
+                    "on-error": "#690005",
+                    "on-background": "#e5e2e1",
+                    "surface-bright": "#3a3939",
+                    "secondary-fixed": "#c8c6c5",
+                    "inverse-on-surface": "#313030",
+                    "tertiary-container": "#af8b47",
+                    "tertiary-fixed": "#775a19",
+                    "inverse-surface": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Space Grotesk"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.grainy-overlay {
+    position: relative
+    }
+.grainy-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAFceJyBm75FD8N8V4ldBtYL1yZWrzeD1kk2K5Y2ihbfMQx22_V_24iR84Sh-O9yLmTuBRPDObFFKLz3iwWYTLoA8ynu9xbX_PUEVoy0LfDyeCyDF1rCRUnMx4VVGbsQIB8r1DdeKHT6ltuzORgXZBvhsoIrGRXI7hKRXZGHmRUd_GKDBO4vDYHktrxV_vgP9YFeXFCSlk9yDUE7fb6EoT6IYIjHzgMjez6vmz0RW3NSTuyE-7fy-wZYm-Hi9L6w6B9FNwtJh3_i4U);
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 10
+    }
+.redaction {
+    background-color: #000;
+    color: transparent;
+    cursor: help
+    }
+.redaction:hover {
+    background-color: transparent;
+    color: inherit
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-white grainy-overlay">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#131313] shadow-[0_40px_60px_-15px_rgba(0,0,0,0.8)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer">menu</span>
+<h1 class="font-['Epilogue'] font-black uppercase tracking-widest text-xl text-white">NOIR DETECTIVE</h1>
+</div>
+<div class="font-['Space_Grotesk'] text-sm tracking-widest text-white">
+            00:00 | 0 PTS
+        </div>
+</header>
+<main class="min-h-screen pt-24 pb-32 px-4 md:px-12 flex justify-center items-start">
+<div class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-12 gap-0 relative">
+<!-- Left Side: Victim Photo & Metadata -->
+<div class="md:col-span-4 bg-surface-container-high p-8 shadow-[0_40px_60px_-15px_rgba(0,0,0,0.9)] z-20 relative">
+<div class="aspect-[3/4] bg-surface-container-lowest overflow-hidden mb-6 relative">
+<img alt="Victim Portrait" class="w-full h-full object-cover grayscale contrast-125 brightness-75 mix-blend-luminosity" data-alt="gritty black and white high contrast portrait of a middle-aged man in a fedora, dramatic low-key lighting, film grain texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMta_GIc9Z9jer9tFk1_L3OdtSQO8iE3Ch2NvRD8d6An-FwQMJZv2-l1kih2dyx8gidYi5rEu2oxE5Rs4LaKYtm7xoJvWJoT-iPLeO7D6ZVJFYy_bKPPGXqXpEQfpot4iduow_PKzO1FqBj0aDrxNfMJns2UCf6m-r426Iqni_ZK0e_8r9jmwkdTSOerpqO1MMuEnEHzJp_zdoJcZ1jPMMW-jQs5GoqZfCjClgmBADfgRMn-b6SESDEBi8m1Autn0zWEkfgq7SCY8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-fixed text-white px-2 py-1 text-[10px] font-bold tracking-widest uppercase">EXHIBIT A</span>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<p class="text-[10px] font-bold text-primary-fixed uppercase tracking-[0.2em] mb-1">Subject Identity</p>
+<h2 class="font-headline text-2xl font-black uppercase leading-none text-white">ELIAS VANCE</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Status</p>
+<p class="text-sm font-medium text-white uppercase">DECEASED</p>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">COD</p>
+<p class="text-sm font-medium text-white uppercase">PENDING</p>
+</div>
+</div>
+<div class="pt-6 border-t border-white/5">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-2">Forensic Tags</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-lowest text-on-surface-variant border border-outline-variant/20">RAINY-ALLEY</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-lowest text-on-surface-variant border border-outline-variant/20">02:14-AM</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-lowest text-on-surface-variant border border-outline-variant/20">45-CAL</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: The Briefing Paper -->
+<div class="md:col-span-8 bg-[#E5E2E1] p-10 md:p-16 md:-ml-4 mt-8 md:mt-12 shadow-[40px_40px_80px_-20px_rgba(0,0,0,1)] z-10 text-[#131313] grainy-overlay">
+<div class="mb-12 flex justify-between items-start border-b border-[#131313]/10 pb-6">
+<div>
+<p class="font-headline font-black text-4xl leading-none uppercase tracking-tighter">CASE FILE: 49-B</p>
+<p class="font-label text-xs uppercase tracking-widest mt-2 font-bold">Homicide Division | Precinct 12</p>
+</div>
+<div class="text-right">
+<p class="font-label text-xs font-bold uppercase tracking-widest opacity-60">Priority</p>
+<p class="font-label text-lg font-black text-primary-fixed uppercase tracking-tighter">IMMEDIATE</p>
+</div>
+</div>
+<div class="space-y-8 font-label text-base leading-relaxed max-w-2xl">
+<p>
+                        Vance was found slumped against a dumpster in the garment district. No wallet, no ID—just a single brass key tucked into the lining of his trench coat.
+                    </p>
+<p>
+                        The scene was scrubbed clean. Too clean. Not a single shell casing left behind, despite the three entry wounds in his chest. Someone wanted this quiet, but they left behind <span class="redaction">a ledger containing names from the Mayor's office</span> that they shouldn't have.
+                    </p>
+<div class="pl-6 border-l-4 border-primary-fixed py-2 bg-black/5">
+<p class="text-sm italic font-medium">
+                            "The city is a web of secrets, and tonight, Vance got caught in the wrong strand. Find the spider before the rain washes away the scent."
+                        </p>
+<p class="text-[10px] font-bold uppercase mt-2 tracking-widest">— DETECTIVE'S LOG</p>
+</div>
+<p>
+                        Your objective is clear: Reconstruct the timeline, identify the shooter, and uncover the link between Vance and the precinct's ongoing corruption probe. The clock starts when you open the file.
+                    </p>
+</div>
+<div class="mt-16 flex flex-col sm:flex-row gap-6 items-center">
+<button class="w-full sm:w-auto px-10 py-5 bg-[#131313] text-white font-headline font-black text-xl uppercase tracking-widest hover:bg-primary-fixed active:bg-primary-fixed-dim transition-all duration-300">
+                        BEGIN INVESTIGATION
+                    </button>
+<button class="w-full sm:w-auto px-8 py-5 border border-[#131313]/20 font-headline font-bold text-sm uppercase tracking-widest hover:bg-[#131313]/5 transition-colors">
+                        REQUEST REINFORCEMENTS
+                    </button>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="hidden lg:block absolute -top-8 -right-8 w-32 h-32 opacity-10 pointer-events-none">
+<img alt="Stamp" class="grayscale" data-alt="vintage rubber stamp ink smudge texture, circular weathered pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMmweFttzNprGfaXFa40fx--Wxtr-1XWSZvJ63b5LbqFU1XXVyYDBVWmVytDLJ9kITTgpirSWrFNO-rmSBiLrlpBR_WHsQ4vone1q6vw5wHz4iy1KBSuvCB8v8YdyfjXL8MCRFA2RO52fG5jvONok8nioy036sNHes6ib749K35p6CcLHwNBH6qcw_fC4ucL7NUQ5bVgURIk_Wr9mK7gU4JRcTgSdcCUaOt_f5Ph3TUGsXaKxxbGaUlM-Rj9l-LK9LIcw2WQbQm68"/>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 h-20 bg-[#131313] shadow-[0_-20px_50px_rgba(0,0,0,0.9)]">
+<a class="flex flex-col items-center justify-center text-[#B22A27] font-bold group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-95 transition-transform" data-icon="folder_open">folder_open</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest">DOSSIER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-white transition-all group-active:scale-95" data-icon="search_check">search_check</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest group-hover:text-white transition-all">CLUES</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-white transition-all group-active:scale-95" data-icon="group">group</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest group-hover:text-white transition-all">SUSPECTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C6C6C6] group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-white transition-all group-active:scale-95" data-icon="history_edu">history_edu</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest group-hover:text-white transition-all">ARCHIVE</span>
+</a>
+</nav>
+</body></html>
